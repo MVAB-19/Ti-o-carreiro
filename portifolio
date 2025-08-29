@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio Tião Carreiro | Guit Rubh</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #6a3e1a;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #6a3e1a;
+      border-bottom: 2px solid #6a3e1a;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background: #6a3e1a;
+      color: white;
+      font-size: 0.9rem;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+    a {
+      color: #b36f24;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tião Carreiro</h1>
+    <p>Portfólio para Guit Rubh</p>
+  </header>
+  <main>
+    <section id="sobre">
+      <h2>Sobre Tião Carreiro</h2>
+      <p>
+        Tião Carreiro (José Dias Nunes) foi um dos maiores ícones da música sertaneja de raiz brasileira. 
+        Reconhecido como um dos pioneiros do <strong>modão caipira</strong>, sua carreira marcou profundamente a cultura do country brasileiro, influenciando gerações de artistas.
+      </p>
+    </section>
+    <section id="estilo">
+      <h2>Estilo Musical</h2>
+      <ul>
+        <li><strong>Gênero:</strong> Música Sertaneja de Raiz / Viola Caipira</li>
+        <li><strong>Influências:</strong> Modão caipira tradicional, raiz rural brasileira, música caipira de viola</li>
+        <li><strong>Características:</strong> Viola caipira em destaque, letras que refletem o cotidiano do interior, voz marcante e emotiva</li>
+      </ul>
+    </section>
+    <section id="conquistas">
+      <h2>Principais Conquistas</h2>
+      <ul>
+        <li>Pioneiro no desenvolvimento da música sertaneja de raiz</li>
+        <li>Fundador da dupla <em>Tião Carreiro & Pardinho</em></li>
+        <li>Compositor de clássicos como "Pagode em Brasília", "Boi Soberano" e "O Menino da Porteira"</li>
+        <li>Reconhecimento nacional e internacional</li>
+      </ul>
+    </section>
+    <section id="discografia">
+      <h2>Discografia Selecionada</h2>
+      <ul>
+        <li>1970 – Tião Carreiro & Pardinho</li>
+        <li>1975 – Modão Caipira - A Raiz do Sertanejo</li>
+        <li>1980 – Clássicos da Viola</li>
+        <li>1985 – Histórias da Roça</li>
+      </ul>
+    </section>
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Instagram: <a href="https://instagram.com/tiao.carreiro.oficial" target="_blank">@tiao.carreiro.oficial</a></p>
+      <p>YouTube: Canal oficial Tião Carreiro</p>
+      <p>Email: contato@tiao.carreiro.com.br</p>
+    </section>
+  </main>
+  <footer>
+    © 2025 Tião Carreiro - Portfólio Guit Rubh
+  </footer>
+</body>
+</html>
